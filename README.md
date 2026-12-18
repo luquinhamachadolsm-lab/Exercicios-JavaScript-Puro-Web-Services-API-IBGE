@@ -7,3 +7,4 @@ Exercícios com apenas javascript
 - **Lista com setInterval** Exibe um item específico a partir de seu índice.
 - **Estados brasileiros listados com a API do IBGE**
 
+- Disponível em javascriptpuroapiibge.netlify.app
